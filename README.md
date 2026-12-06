@@ -11,6 +11,7 @@ My stack is **Next.js · TypeScript · Tailwind CSS · GSAP**.
 
 - **Frontend Developer at Korrect Games** — an online sports gaming company serving the Nigerian and UK markets. I build the player-facing web experience: responsive landing pages, Strapi-powered content and game-screen animations.
 - **Building [SABI FIT](https://sabi-fit.vercel.app/)** — a gym tracker built around how people actually train, with a Spotify-Wrapped-style monthly recap on the way.
+- **Fellow at Learn2Earn** — training as an AI-native engineer, with hands-on Python practice.
 
 ### Selected work
 
